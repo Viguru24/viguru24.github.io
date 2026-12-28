@@ -15,25 +15,25 @@
   ],
   "icons": [
     {
-      "src": "https://wsrv.nl/?url=viguru24.github.io/wordwave/icon.svg&w=192&h=192&output=png&v=20261228b",
+      "src": "https://wsrv.nl/?url=viguru24.github.io/wordwave/icon.svg&w=192&h=192&output=png&v=20261228c",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://wsrv.nl/?url=viguru24.github.io/wordwave/icon.svg&w=512&h=512&output=png&v=20261228b",
+      "src": "https://wsrv.nl/?url=viguru24.github.io/wordwave/icon.svg&w=512&h=512&output=png&v=20261228c",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://wsrv.nl/?url=viguru24.github.io/wordwave/icon-maskable.svg&w=192&h=192&output=png&v=20261228b",
+      "src": "https://wsrv.nl/?url=viguru24.github.io/wordwave/icon-maskable.svg&w=192&h=192&output=png&v=20261228c",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "https://wsrv.nl/?url=viguru24.github.io/wordwave/icon-maskable.svg&w=512&h=512&output=png&v=20261228b",
+      "src": "https://wsrv.nl/?url=viguru24.github.io/wordwave/icon-maskable.svg&w=512&h=512&output=png&v=20261228c",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

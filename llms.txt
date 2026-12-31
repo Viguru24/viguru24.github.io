@@ -43,6 +43,6 @@
 - [Viguru24/Viguru24](https://github.com/Viguru24/Viguru24) (MIT): GitHub profile showcase & Quick Download Hub.
 - [Viguru24/viguru24.github.io](https://github.com/Viguru24/viguru24.github.io) (MIT): Viguru24 Sovereign Software Suite Showcase Portal.
 - [Viguru24/Curriculum-Vitae](https://github.com/Viguru24/Curriculum-Vitae): Louis De Souza — Curriculum Vitae.
-- [Viguru24/rotary-club-website](https://github.com/Viguru24/rotary-club-website): Rotary Club of Caterham website & Easter Bunny Fun Run platform.
+- [Viguru24/rotary-club-website](https://github.com/Viguru24/rotary-club-website): Rotary Club of Caterham website & event management platform.
 - [Viguru24/queen-of-clean-demo](https://github.com/Viguru24/queen-of-clean-demo): Queen of Clean London cleaning website showcase.
 - [Viguru24/multigravity-pro](https://github.com/Viguru24/multigravity-pro): Multi-profile Antigravity IDE runner (fork).
